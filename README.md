@@ -2,7 +2,7 @@
 
 # Credit Card Fraud Risk Analysis (Power BI)
 
-I built this dashboard to analyze 1,000 credit card transactions (₹12.23M total volume) across multiple banks and card networks (`Visa`, `Mastercard`, `RuPay`, `Amex`). The goal was to spot which fraud types drive the highest financial loss, which states see the most activity, and when fraud spikes during the year.
+I built this dashboard to analyze 1,000 credit card transactions (₹12.23M total volume) across multiple Merchants and card networks. The goal was to spot which fraud types drive the highest financial loss, which states see the most activity, and when fraud spikes during the year.
 
 ![Dashboard Preview](Dashboard.png)
 
